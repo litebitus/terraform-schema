@@ -10,6 +10,9 @@ import (
 var rootSchema = &hcl.BodySchema{
 	Blocks: []hcl.BlockHeaderSchema{
 		{
+			Type: "test",
+		},
+		{
 			Type:       "run",
 			LabelNames: []string{"name"},
 		},
